@@ -8,6 +8,5 @@ grid_search:
   max_depth: [3, 5, 7]
 
 
-# check yaml 
-# python -c "import yaml; print(yaml.safe_load(open('params.yaml')))"
-# {'data_split': {'train_size': 0.8, 'random_state': 42}, 'grid_search': {'n_esti
+
+
