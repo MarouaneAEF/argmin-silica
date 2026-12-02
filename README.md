@@ -104,7 +104,3 @@ To run an experiment, edit `params.yaml`, then run `dvc repro`, and compare with
 ## Stack
 
 Python 3.12 · pandas · scikit-learn · DVC (S3 remote on DagsHub) · Git / GitHub
-
----
-
-*Initial project structure from the DataScientest MLOps program.*
